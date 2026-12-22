@@ -1,9 +1,9 @@
 {
-"t": 1797966646,
+"t": 1797967596,
 "stores": {
-"بي تك": 37,
-"رنين": 828,
-"العربي": 5
+"بي تك": 36,
+"رنين": 819,
+"العربي": 0
 },
 "offers": [
 {
@@ -82,6 +82,17 @@
 "pct": 50,
 "url": "https://www.raneen.com/ar/200-90-36",
 "img": "https://www.raneen.com/media/catalog/product/1/_/1_8bzuxehltbpwbcrj.jpg"
+},
+{
+"id": "0a49fd3e1659",
+"store": "رنين",
+"item": "خلاط",
+"title": "خلاط سوكاني 1500 وات 1.6 لتر بمطحنة وكبة - موديل SK-03062N",
+"price": 1309,
+"old": 2512,
+"pct": 48,
+"url": "https://www.raneen.com/ar/ran-znagdrj-conf",
+"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1792675369414_1_4.jpg"
 },
 {
 "id": "e714a583d7ab",
@@ -458,17 +469,6 @@
 "img": "https://www.raneen.com/media/catalog/product/s/m/smf098-pansy20bl2090cm_vjko5oiw2nbirr0g.jpg"
 },
 {
-"id": "aba139af805a",
-"store": "رنين",
-"item": "خلاط",
-"title": "محضر طعام ميانتا ميللي فول سيت، 1000 وات، وعاء 2.5 لتر، خلاط 2 لتر، 28 وظيفة، FP141535J - أسود ذهبي",
-"price": 3519,
-"old": 4809,
-"pct": 27,
-"url": "https://www.raneen.com/ar/el1160020bng",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1160020bng_1.jpg"
-},
-{
 "id": "79a9469358ec",
 "store": "رنين",
 "item": "مروحة سقف",
@@ -533,6 +533,17 @@
 "pct": 26,
 "url": "https://www.raneen.com/ar/royal-gas-cooker-4-burners-auto-ignition-60-x-90-cm-2010343-silver",
 "img": "https://www.raneen.com/media/catalog/product/2/0/2010343_rwvesfr3soerqhox.jpg"
+},
+{
+"id": "f616cecceb00",
+"store": "رنين",
+"item": "سخان مياه",
+"title": "سخان كهرباء اولمبيك، 50 لتر، ديجيتال، هيرو تربو، O-945105437 - ابيض",
+"price": 5159,
+"old": 7003,
+"pct": 26,
+"url": "https://www.raneen.com/ar/olympic-o-945105437-electric-water-heater-50-liters-digital-hero-turbo-whiteel1098744wit-conf",
+"img": "https://www.raneen.com/media/catalog/product/n/e/new-project_oyu3ch4orkowntvw_1.jpg"
 },
 {
 "id": "222181f9614d",
@@ -920,17 +931,6 @@
 "img": "https://www.raneen.com/media/catalog/product/1/_/1_1217_2.jpg"
 },
 {
-"id": "9dcbcaf50665",
-"store": "العربي",
-"item": "مكنسة كهربائية",
-"title": "مكنسة كارشر لاسلكية محمولة 70 وات 2×1 أبيض CVH 2",
-"price": 4500,
-"old": 5500,
-"pct": 18,
-"url": "https://www.elarabygroup.com/ar/karcher-handheld-vacuum-cleaner-70-watt-2x1-white-cvh-2",
-"img": "https://www.elarabygroup.com/media/catalog/product/cache/3495d522e9ac8b580d54c7d730441906/k/a/karcher-cordless-handheld-vacuum-cleaner-70-watt-2x1-white-cvh-2-front.jpg"
-},
-{
 "id": "4857608640a3",
 "store": "رنين",
 "item": "مروحة سقف",
@@ -1008,17 +1008,6 @@
 "img": "https://www.raneen.com/media/catalog/product/6/_/6_lntafv5m8meywubs_1_2.jpg"
 },
 {
-"id": "dce70e4c9ef6",
-"store": "العربي",
-"item": "مكنسة كهربائية",
-"title": "مكنسة برميلية كارشر 1800 وات أسود DVAC 1800",
-"price": 7500,
-"old": 9000,
-"pct": 17,
-"url": "https://www.elarabygroup.com/ar/karcher-pail-can-vacuum-cleaner-1800-watt-black-dvac-1800",
-"img": "https://www.elarabygroup.com/media/catalog/product/cache/3495d522e9ac8b580d54c7d730441906/k/a/karcher-pail-can-vacuum-cleaner-1800-watt-black-dvac-1800-accessories.jpg"
-},
-{
 "id": "1fd1f5609c89",
 "store": "رنين",
 "item": "مروحة سقف",
@@ -1030,14 +1019,14 @@
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1781561556268_1_1.jpg"
 },
 {
-"id": "724dad77a316",
+"id": "0e320844f94b",
 "store": "رنين",
 "item": "شاشة تليفزيون الصالة",
 "title": "تلفزيون سمارت سامسونج، 55 بوصة، OLED، دقة 4k، ريسيفر داخلي، QA55S85HAEXEG - اسود",
 "price": 49499,
 "old": 58599,
 "pct": 16,
-"url": "https://www.raneen.com/ar/el1152433blk?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDYzeXBxVnx8fDM5LjMzfDExN2M5MTMwLWQ4NzUtNDExMC1hMTJiLTAyNGNhNjZhYmI2OXwxMTdjOTEzMC1kODc1LTQxMTAtYTEyYi0wMjRjYTY2YWJiNjl8QVJBQklDfDB8MjAyNi0xMi0yMlQxOToxMDoyMlp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtdCmog3Nh-ArE&one_placement_id=39",
+"url": "https://www.raneen.com/ar/el1152433blk",
 "img": "https://www.raneen.com/media/catalog/product/w/h/whatsapp_image_2026-07-27_at_1.56.07_pm.jpeg"
 },
 {
@@ -1129,14 +1118,25 @@
 "img": "https://www.raneen.com/media/catalog/product/t/o/toshiba-fan-stand-16-with-remote-control-white-f-asd60egw_dwe85htvfptphyim_1_1.jpg"
 },
 {
-"id": "a3dfad0f9bc0",
+"id": "419171adddbf",
+"store": "رنين",
+"item": "ميكروويف",
+"title": "ميكروويف بالشواية ميانتا، 32 لتر، 1000 وات، MW321117A - اسود",
+"price": 8499,
+"old": 10049,
+"pct": 15,
+"url": "https://www.raneen.com/ar/el1139432blk?one_ad_id=UFJPRFVDVHwzOFl8MHwwfDB8TjFUfFFibnwyNjh8MHwwfDM5fDVOUXoyUXx8fDQuMDB8NzkyZTEzMDMtOWNkZS00ODlmLTg1OTAtZDFiNjIwMTE1NjYwfDc5MmUxMzAzLTljZGUtNDg5Zi04NTkwLWQxYjYyMDExNTY2MHxBUkFCSUN8MHwyMDI2LTEyLTIyVDE5OjI1OjE4WnxbXXzZhdmK2YPYsdmI2YjZitmBfHx8W12kIbGVGA6EKA&one_placement_id=39",
+"img": "https://www.raneen.com/media/catalog/product/m/i/mienta-microwave-eclipse-32l-1000w-mw321117a.jpg"
+},
+{
+"id": "24697fccc790",
 "store": "رنين",
 "item": "شاشة تليفزيون الصالة",
 "title": "تلفزيون سمارت سامسونج، 65 بوصة، UHD ، Mini LED، ريسيفر داخلي، بدون إطار، UA65M70HAUXEG - اسود",
 "price": 28999,
 "old": 33899,
 "pct": 14,
-"url": "https://www.raneen.com/ar/catalog/product/view/id/1791836/s/el1152332blk/?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDV4cTFzMXx8fDE2Ljg0fDExN2M5MTMwLWQ4NzUtNDExMC1hMTJiLTAyNGNhNjZhYmI2OXwxMTdjOTEzMC1kODc1LTQxMTAtYTEyYi0wMjRjYTY2YWJiNjl8QVJBQklDfDB8MjAyNi0xMi0yMlQxOToxMDoyMlp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtd96VH7UtEMI8&one_placement_id=39",
+"url": "https://www.raneen.com/ar/catalog/product/view/id/1791836/s/el1152332blk/?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDV4cTFzMXx8fDE2Ljg0fDkwNjE2ZjhlLTNiYmQtNDk5ZS1iOTRmLTZjYTI2MjQ3NjRhMXw5MDYxNmY4ZS0zYmJkLTQ5OWUtYjk0Zi02Y2EyNjI0NzY0YTF8QVJBQklDfDB8MjAyNi0xMi0yMlQxOToyNjoxMFp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtduuo2cICFIl4&one_placement_id=39",
 "img": "https://www.raneen.com/media/catalog/product/e/g/eg-mini-led-m70h-ua65m70hauxeg-552250114_1.jpg"
 },
 {
@@ -1162,25 +1162,14 @@
 "img": "https://www.raneen.com/media/catalog/product/1/b/1b820832-adcd-401d-a9e2-d11711181dbe.jpg"
 },
 {
-"id": "1e19219d55c6",
-"store": "بي تك",
-"item": "قلاية هوائية (إير فراير)",
-"title": "اير فراير بلاك اند ديكر ، سعة 12 لتر ، 1500 وات ، فضي - AOF100-B5",
-"price": 5997,
-"old": 6999,
-"pct": 14,
-"url": "https://btech.com/ar/p/black-decker-air-fryer-12l-silver-aof100-b5",
-"img": ""
-},
-{
-"id": "22cd2aa0416b",
+"id": "d6789992f29d",
 "store": "رنين",
 "item": "مكنسة كهربائية",
 "title": "مكنسة كهربائية توربين بلس تاتش، 2600 وات، بالاضافة الى كبة زجاج، 1 لتر، 700 وات - اسود فضي",
 "price": 6219,
 "old": 7270,
 "pct": 14,
-"url": "https://www.raneen.com/ar/el1139317bns?one_ad_id=UFJPRFVDVHwzQTB8MHwwfDB8TndrfFFHYnwyNjh8MHwwfDM5fDR5QzE4SHx8fDMuMDB8MDBiZTljNzktZjllNi00OTMyLWFiNzItZDhiNzU4OWMwYzhkfDAwYmU5Yzc5LWY5ZTYtNDkzMi1hYjcyLWQ4Yjc1ODljMGM4ZHxBUkFCSUN8MHwyMDI2LTEyLTIyVDE5OjEwOjEzWnxbXXzZhdmD2YbYs9ipINmD2YfYsdio2KfYptmK2Kl8fHxbXRDmPFWrdNGJ&one_placement_id=39",
+"url": "https://www.raneen.com/ar/el1139317bns?one_ad_id=UFJPRFVDVHwzQTB8MHwwfDB8TndrfFFHYnwyNjh8MHwwfDM5fDR5QzE4SHx8fDMuMDB8MjZlZWI2M2EtNDEwYy00MTVlLTlhMDEtNmUzNDQwYjhiZDQxfDI2ZWViNjNhLTQxMGMtNDE1ZS05YTAxLTZlMzQ0MGI4YmQ0MXxBUkFCSUN8MHwyMDI2LTEyLTIyVDE5OjI2OjAxWnxbXXzZhdmD2YbYs9ipINmD2YfYsdio2KfYptmK2Kl8fHxbXWz5nUDWJmNI&one_placement_id=39",
 "img": "https://www.raneen.com/media/catalog/product/1/e/1el1139317bns_zzse6axuvjz6hzno.jpg"
 },
 {
@@ -1237,17 +1226,6 @@
 "pct": 13,
 "url": "https://btech.com/ar/p/fresh-nofrost-upright-deep-freezer-270-liter-inverter-motor-black-fnu-lr271sb-4k-23641",
 "img": ""
-},
-{
-"id": "ebe9c98b413d",
-"store": "رنين",
-"item": "سخان مياه",
-"title": "سخان كهربائى ديجيتال تورنيدو، 55 لتر، EWH-S55CSE-S - فضى",
-"price": 14799,
-"old": 17027,
-"pct": 13,
-"url": "https://www.raneen.com/ar/el1067465slv-1",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1067465slv_7yjfpfcxzdtkkyqi.jpg"
 },
 {
 "id": "c0ce34f58aea",
@@ -1547,17 +1525,6 @@
 "img": "https://www.raneen.com/media/catalog/product/m/i/minlo-21-11-201978229_black_v13-copy.jpg"
 },
 {
-"id": "cf403b6b1d03",
-"store": "رنين",
-"item": "ميكروويف",
-"title": "ميكروويف كهربائي بالشواية كينوود، 42 لتر، 1000 وات، MWM42.000BK - اسود",
-"price": 11618,
-"old": 13017,
-"pct": 11,
-"url": "https://www.raneen.com/ar/el1100239blk-1",
-"img": "https://www.raneen.com/media/catalog/product/3/-/3-1_2.jpg"
-},
-{
 "id": "0af9eda8e648",
 "store": "بي تك",
 "item": "كولدير مياه",
@@ -1611,17 +1578,6 @@
 "pct": 9,
 "url": "https://www.raneen.com/ar/el1097854slv-1",
 "img": "https://www.raneen.com/media/catalog/product/e/l/el1097854slv-goldena_n8z5qe7zk222gcka_3.jpg"
-},
-{
-"id": "0a18aca61dd5",
-"store": "العربي",
-"item": "مكنسة كهربائية",
-"title": "مكنسة برميلية كارشر 2200 وات أسود DVAC 2200",
-"price": 10000,
-"old": 11000,
-"pct": 9,
-"url": "https://www.elarabygroup.com/ar/karcher-pail-can-vacuum-cleaner-2200-watt-black-dvac-2200",
-"img": "https://www.elarabygroup.com/media/catalog/product/cache/3495d522e9ac8b580d54c7d730441906/k/a/karcher-pail-can-vacuum-cleaner-2200-watt-black-dvac-2200-accessories.jpg"
 },
 {
 "id": "bee939ca61f8",
