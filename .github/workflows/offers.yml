@@ -1,0 +1,25 @@
+name: offers
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: offers
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect offers
+        run: python offers.py offers.json
+      - name: Save if changed
+        run: |
+          git config user.name "bsbosa-bot"
+          git config user.email "bsbosa-bot@users.noreply.github.com"
+          git add offers.json
+          if ! git diff --cached --quiet; then git commit -m "Update offers" && git push; fi
