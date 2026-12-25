@@ -1,8 +1,8 @@
 {
-"t": 1798203677,
+"t": 1798225019,
 "stores": {
-"بي تك": 55,
-"رنين": 832,
+"بي تك": 57,
+"رنين": 840,
 "العربي": 0
 },
 "offers": [
@@ -326,6 +326,17 @@
 "img": "https://www.raneen.com/media/catalog/product/1/h/1ho1139005rd1_q34xxyonlsiypvsg.jpg"
 },
 {
+"id": "6ffdda589db5",
+"store": "رنين",
+"item": "ثلاجة",
+"title": "ثلاجة ديفروست جوستو يونيون اير، ديجيتال، 280 لتر، باب واحد، RS-320BB-DHGHUSTO - اسود",
+"price": 10200,
+"old": 15050,
+"pct": 32,
+"url": "https://www.raneen.com/ar/el1114646blk-2",
+"img": "https://www.raneen.com/media/catalog/product/1/-/1-1_0yxqwtia3eusme0w_7.jpg"
+},
+{
 "id": "a17fd219dd4f",
 "store": "رنين",
 "item": "كبة / محضر طعام",
@@ -612,17 +623,6 @@
 "img": "https://www.raneen.com/media/catalog/product/e/l/el1114511wit_10.jpg"
 },
 {
-"id": "19ade64b2358",
-"store": "رنين",
-"item": "خلاط",
-"title": "خلاط كهربائي ميانتا ، 1.75 لتر ، 800 وات ، BL1271G - اسود",
-"price": 1699,
-"old": 2224,
-"pct": 24,
-"url": "https://www.raneen.com/ar/el1147727bk1-conf",
-"img": "https://www.raneen.com/media/catalog/product/0/2/02f8feb2811b-4slkvd6eklogji2g-1_p053aabd4uphoecm.jpg"
-},
-{
 "id": "5a0f0330f1fa",
 "store": "رنين",
 "item": "غسالة أطباق",
@@ -632,6 +632,17 @@
 "pct": 23,
 "url": "https://www.raneen.com/ar/el1098395blk-1",
 "img": "https://www.raneen.com/media/catalog/product/e/l/el1098395blk_xlxwsnxu0jqa6bfm.jpg"
+},
+{
+"id": "e99dda4b7576",
+"store": "رنين",
+"item": "حلة ضغط كهربائية",
+"title": "حلة الضغط بيانكا 12 لتر - إنديكشن - بيج",
+"price": 4075,
+"old": 5304,
+"pct": 23,
+"url": "https://www.raneen.com/ar/bianca-12l-induction-pressure-cooker-beige-safe-efficient",
+"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1778678759009_1.jpg"
 },
 {
 "id": "d70c8db2b352",
@@ -700,14 +711,14 @@
 "img": ""
 },
 {
-"id": "6754502c7608",
+"id": "9f5b0838e3e8",
 "store": "رنين",
 "item": "طقم حلل استانلس",
 "title": "طقم حلل جرانيت مضلع نيوفلام كوري، 14 قطعة - اسود",
 "price": 14999,
 "old": 19150,
 "pct": 22,
-"url": "https://www.raneen.com/ar/ho1120983bk1?one_ad_id=UFJPRFVDVHwzQUN8MHwwfDB8TVozfFRacXwyNjh8MHwwfDM5fDdZcVRoUHx8fDkuNjV8Nzg4NDU5MjQtZDRkYS00NTIwLWIzOGUtOGM1ZDBlNDI2ZWVmfDc4ODQ1OTI0LWQ0ZGEtNDUyMC1iMzhlLThjNWQwZTQyNmVlZnxBUkFCSUN8MHwyMDI2LTEyLTI1VDEzOjAxOjA1WnxbXXzYt9mC2YUg2K3ZhNmEINin2LPYqtin2YbZhNizfHx8W124d0F8M9AVXA&one_placement_id=39",
+"url": "https://www.raneen.com/ar/ho1120983bk1?one_ad_id=UFJPRFVDVHwzS2l8MHwwfDB8TVozfFRacXwyNjh8MHwwfDM5fDdZcVRoUHx8fDkuNjh8ODU5NTZjMDItZWVlYi00NGIzLTllYTMtYjUzYzQ3NWUwOTFkfDg1OTU2YzAyLWVlZWItNDRiMy05ZWEzLWI1M2M0NzVlMDkxZHxBUkFCSUN8MHwyMDI2LTEyLTI1VDE4OjU2OjQ3WnxbXXzYt9mC2YUg2K3ZhNmEINin2LPYqtin2YbZhNizfHx8W137P8eENb18jA&one_placement_id=39",
 "img": "https://www.raneen.com/media/catalog/product/h/o/ho1120983bk1.jpg"
 },
 {
@@ -788,6 +799,17 @@
 "img": ""
 },
 {
+"id": "157f7c314a2c",
+"store": "رنين",
+"item": "مروحة استاند",
+"title": "مروحة ستاند تورنيدو، 18 بوصة، 4 ريشة، 3 سرعات، TSF-18MB - اسود احمر",
+"price": 3420,
+"old": 4254,
+"pct": 20,
+"url": "https://www.raneen.com/ar/tornado-tsf-18mb-stand-fan-18-inch-4-blades-3-speeds-black-red-2",
+"img": "https://www.raneen.com/media/catalog/product/r/t/rt43527blkrd_pklymkagwixvnhuf.jpg"
+},
+{
 "id": "6a8dd04b9176",
 "store": "رنين",
 "item": "مروحة استاند",
@@ -799,6 +821,17 @@
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1779357383087_1_4.jpg"
 },
 {
+"id": "d9ef832019f1",
+"store": "رنين",
+"item": "خلاط",
+"title": "خلاط تورنيدو، 1.5 لتر 600 وات، TB-600/2 - ابيض اسود",
+"price": 2179,
+"old": 2730,
+"pct": 20,
+"url": "https://www.raneen.com/ar/el1052808bnw-conf",
+"img": "https://www.raneen.com/media/catalog/product/1/5/1506_k0zqd88l4julispf.jpg"
+},
+{
 "id": "11c403d1f23a",
 "store": "بي تك",
 "item": "مكواة بخار",
@@ -808,17 +841,6 @@
 "pct": 20,
 "url": "https://btech.com/ar/p/kenwood-steam-iron-2600w-stp70000wg",
 "img": ""
-},
-{
-"id": "d7374284f913",
-"store": "رنين",
-"item": "تكييف",
-"title": "تكييف سبليت كاريير إكس كوول إنفرتر، 1.5 حصان بارد فقط ، 53KHEFT12DN8-708F - ابيض",
-"price": 26898,
-"old": 33099,
-"pct": 19,
-"url": "https://www.raneen.com/ar/carrier-53kheft12dn8-708f-x-cool-inverter-split-air-conditioner-1-5-hp-cooling-only-white-3",
-"img": "https://www.raneen.com/media/catalog/product/s/c/screenshot-2025-08-20-184141_lnduq4q2p4tcmy63_15_3.jpg"
 },
 {
 "id": "4267cd25c481",
@@ -942,17 +964,6 @@
 "img": "https://www.raneen.com/media/catalog/product/r/-/r-2010345_vox69jwq91g0n5f4.jpg"
 },
 {
-"id": "30660a204ec5",
-"store": "رنين",
-"item": "حلة ضغط كهربائية",
-"title": "حلة ضغط اوتوماتيك ستانلس ستيل الزا، 14 لتر - فضي",
-"price": 6699,
-"old": 8095,
-"pct": 17,
-"url": "https://www.raneen.com/ar/ho1125167sl1",
-"img": "https://www.raneen.com/media/catalog/product/1/2/126_bbw6k4s6odxrfmmb.jpg"
-},
-{
 "id": "855190ed8d6e",
 "store": "رنين",
 "item": "ثلاجة",
@@ -1052,26 +1063,26 @@
 "img": ""
 },
 {
-"id": "0e320844f94b",
+"id": "b991ece79ad8",
+"store": "رنين",
+"item": "تكييف",
+"title": "تكييف سبليت بلازما فري اير نيو ريلاكس، 2.25 حصان، بارد ، Fr-18Cr - ابيض",
+"price": 27037,
+"old": 32050,
+"pct": 16,
+"url": "https://www.raneen.com/ar/free-air-fr-18cr-new-plasma-split-air-conditioner-2-25-hp-cold-white-1",
+"img": "https://www.raneen.com/media/catalog/product/a/m/amfr-18cr_1.jpg"
+},
+{
+"id": "f05a8b9cfed4",
 "store": "رنين",
 "item": "شاشة تليفزيون الصالة",
 "title": "تلفزيون سمارت سامسونج، 55 بوصة، OLED، دقة 4k، ريسيفر داخلي، QA55S85HAEXEG - اسود",
 "price": 49499,
 "old": 58599,
 "pct": 16,
-"url": "https://www.raneen.com/ar/el1152433blk",
+"url": "https://www.raneen.com/ar/el1152433blk?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDYzeXBxVnx8fDM4LjM0fDNkNWEyMGJiLWI2MjUtNGQ4NC05ZWRlLWNhYmRmNWNlNjdkZHwzZDVhMjBiYi1iNjI1LTRkODQtOWVkZS1jYWJkZjVjZTY3ZGR8QVJBQklDfDB8MjAyNi0xMi0yNVQxODo1NjozNFp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtdCadrVRbqQJc&one_placement_id=39",
 "img": "https://www.raneen.com/media/catalog/product/w/h/whatsapp_image_2026-07-27_at_1.56.07_pm.jpeg"
-},
-{
-"id": "7d0e6728e6bb",
-"store": "رنين",
-"item": "عجان كهربائي",
-"title": "عجان كهربائى كينوود شيف اكس ال، 1200 وات، 6.7 لتر، KVL4110S - فضى",
-"price": 18024,
-"old": 21332,
-"pct": 16,
-"url": "https://www.raneen.com/ar/kenwood-kvl4110s-mini-food-processor-1200-watt-6-7-liter-silver-kenelc4718-1",
-"img": "https://www.raneen.com/media/catalog/product/1/0/1049001-1_sptcmmgdcxqhkgak_1_1.jpg"
 },
 {
 "id": "daeac8fc72fe",
@@ -1107,17 +1118,6 @@
 "img": ""
 },
 {
-"id": "e99f777ebde9",
-"store": "رنين",
-"item": "ثلاجة",
-"title": "ثلاجة سيجنتشر نوفروست يونيون اير، 2 باب، 370 لتر، ديجيتال، URN-440LBG1A-DTHR - اسود",
-"price": 16899,
-"old": 20086,
-"pct": 16,
-"url": "https://www.raneen.com/ar/el1145657blk-conf",
-"img": "https://www.raneen.com/media/catalog/product/1/_/1_el1145657blk_.jpg"
-},
-{
 "id": "180acda0e7bb",
 "store": "بي تك",
 "item": "قلاية هوائية (إير فراير)",
@@ -1127,6 +1127,17 @@
 "pct": 16,
 "url": "https://btech.com/ar/p/afa8cb39-5452-45d4-87fb-ef2c4858213e",
 "img": ""
+},
+{
+"id": "8f45cb44250e",
+"store": "رنين",
+"item": "عجان كهربائي",
+"title": "عجان كهربائى كينوود شيف اكس ال، 1200 وات، 6.7 لتر، KVL4110S - فضى",
+"price": 18224,
+"old": 21332,
+"pct": 15,
+"url": "https://www.raneen.com/ar/kenwood-kvl4110s-mini-food-processor-1200-watt-6-7-liter-silver-kenelc4718-1",
+"img": "https://www.raneen.com/media/catalog/product/1/0/1049001-1_sptcmmgdcxqhkgak_1_1.jpg"
 },
 {
 "id": "a44b9d2fc2d9",
@@ -1149,6 +1160,17 @@
 "pct": 15,
 "url": "https://btech.com/ar/p/c80eccfd-48d8-49ec-9e11-8b3330c288e6",
 "img": ""
+},
+{
+"id": "751fbe88eb80",
+"store": "رنين",
+"item": "شاشة تليفزيون الصالة",
+"title": "تلفزيون سمارت سامسونج، 65 بوصة، UHD ، Mini LED، ريسيفر داخلي، بدون إطار، UA65M70HAUXEG - اسود",
+"price": 28999,
+"old": 33899,
+"pct": 14,
+"url": "https://www.raneen.com/ar/catalog/product/view/id/1791836/s/el1152332blk/?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDV4cTFzMXx8fDE3LjY2fDNkNWEyMGJiLWI2MjUtNGQ4NC05ZWRlLWNhYmRmNWNlNjdkZHwzZDVhMjBiYi1iNjI1LTRkODQtOWVkZS1jYWJkZjVjZTY3ZGR8QVJBQklDfDB8MjAyNi0xMi0yNVQxODo1NjozNFp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtd8rIAw1zZEJs&one_placement_id=39",
+"img": "https://www.raneen.com/media/catalog/product/e/g/eg-mini-led-m70h-ua65m70hauxeg-552250114_1.jpg"
 },
 {
 "id": "26074b28ef79",
@@ -1239,6 +1261,17 @@
 "img": ""
 },
 {
+"id": "f705177d0aef",
+"store": "بي تك",
+"item": "مكواة بخار",
+"title": "مكواة بخار كينوود ،ازرق - STP75WB",
+"price": 1985,
+"old": 2298,
+"pct": 14,
+"url": "https://btech.com/ar/p/kenwood-steam-iron-2600w-stp75000wb",
+"img": ""
+},
+{
 "id": "5882fd14a53a",
 "store": "بي تك",
 "item": "خلاط",
@@ -1299,7 +1332,7 @@
 "item": "ماكينة قهوة",
 "title": "ماكينة صنع قهوة الاسبريسو ديديكا ديلونجي، 15 بار، EC.685.M - فضي",
 "price": 8679,
-"old": 9953,
+"old": 9955,
 "pct": 13,
 "url": "https://www.raneen.com/ar/delonghi-ec-685-m-dedica-coffee-machine-15-bar-silver",
 "img": "https://www.raneen.com/media/catalog/product/e/c/ec685mslv-conf-nilestore_qrtt5mevvgmlrmrx.jpg"
@@ -1655,28 +1688,6 @@
 "pct": 9,
 "url": "https://btech.com/ar/p/zanussi-delta-gas-water-heater-10-liters-white-5569",
 "img": ""
-},
-{
-"id": "c4c92a490b77",
-"store": "رنين",
-"item": "شاشة تليفزيون الصالة",
-"title": "تلفزيون سمارت سامسونج، 55 بوصة، Neo-QLED، 4K، ريسيفر داخلي، Mini LED، بدون إطار، QA55QN70HAUXEG - اسود",
-"price": 33999,
-"old": 37099,
-"pct": 8,
-"url": "https://www.raneen.com/ar/el1160181blk",
-"img": "https://www.raneen.com/media/catalog/product/w/h/whatsapp_image_2026-11-03_at_11.43.39_am_4_.jpeg"
-},
-{
-"id": "8e5120190e0d",
-"store": "رنين",
-"item": "مروحة استاند",
-"title": "مروحة ستاند ايه تى ايه، 26 بوصة، 4 ريشة، 4 سرعات، FL-650 - فضي اسود",
-"price": 4099,
-"old": 4479,
-"pct": 8,
-"url": "https://www.raneen.com/ar/el1070758blk?one_ad_id=UFJPRFVDVHwzNm58MHwwfDB8TXdkfFQ0dHwyNjh8MHwwfDM5fDZqaHpjWnx8fDQuNDR8OTVmYmIwZTgtZTZhOS00N2U5LTk1MTItNzBjMDliOGNiNzkyfDk1ZmJiMGU4LWU2YTktNDdlOS05NTEyLTcwYzA5YjhjYjc5MnxBUkFCSUN8MXwyMDI2LTEyLTI1VDEzOjAwOjE4WnxbXXzZhdix2YjYrdipINin2LPYqtin2YbYr3x8fFtdNVDQEgFQ5aw&one_placement_id=39",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1070758blk_necya2h52ynrmvul.jpg"
 },
 {
 "id": "42f4742ffe80",
