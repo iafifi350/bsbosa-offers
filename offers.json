@@ -1,8 +1,8 @@
 {
-"t": 1798463635,
+"t": 1798484473,
 "stores": {
-"بي تك": 47,
-"رنين": 800,
+"بي تك": 51,
+"رنين": 813,
 "العربي": 0
 },
 "offers": [
@@ -18,6 +18,17 @@
 "img": "https://www.raneen.com/media/catalog/product/r/o/rofstp50-moreshopping_dekdfwqnwd0w9x64.jpg"
 },
 {
+"id": "5d838c537016",
+"store": "رنين",
+"item": "قلاية هوائية (إير فراير)",
+"title": "قلاية هوائية جاماكي، 1800وات، 7 لتر، JMK5007 - أسود",
+"price": 3019,
+"old": 10019,
+"pct": 70,
+"url": "https://www.raneen.com/ar/air-fryer-jamaki-1800w-7l-jmk5007-blackj-pjmk5007bkl-conf",
+"img": "https://www.raneen.com/media/catalog/product/5/1/51-h6o-v0tb-fl-ac_oskyuvk7lsna3w7c_1.jpg"
+},
+{
 "id": "70c6686b6c6c",
 "store": "رنين",
 "item": "مكواة بخار",
@@ -27,6 +38,61 @@
 "pct": 58,
 "url": "https://www.raneen.com/ar/fv5820g0-conf",
 "img": "https://www.raneen.com/media/catalog/product/f/v/fv5820g0_hbrtbr3ke1zvtwk7.jpg"
+},
+{
+"id": "4c7828bcbe8a",
+"store": "رنين",
+"item": "قلاية هوائية (إير فراير)",
+"title": "قلاية هوائية بلاك اند ديكر، 8 لتر، 1700 وات، 7 وظائف أسود - SAF80-B5",
+"price": 5869,
+"old": 12363,
+"pct": 53,
+"url": "https://www.raneen.com/ar/black-and-decker-saf80-b5-air-fryer-8-liters-1700-watt-7-functions-black",
+"img": "https://www.raneen.com/media/catalog/product/1/-/1-21_qw94g8we26bknzmi.jpg"
+},
+{
+"id": "9ec2158cbe5b",
+"store": "رنين",
+"item": "مكواة بخار",
+"title": "مكواة بخار كينوود 2600 وات، بنفسجي - STP70",
+"price": 1459,
+"old": 3009,
+"pct": 52,
+"url": "https://www.raneen.com/ar/kenwood-stp70-steam-iron-2600-watt-purple",
+"img": "https://www.raneen.com/media/catalog/product/1/-/1-2_uqli1l7rhntqabap.jpg"
+},
+{
+"id": "d283f7cc9acd",
+"store": "رنين",
+"item": "حلة ضغط كهربائية",
+"title": "حله طهى ضغط سوكانى، 9 لتر، 1200 وات، SK-2403 - فضي",
+"price": 4824,
+"old": 10024,
+"pct": 52,
+"url": "https://www.raneen.com/ar/sk-2403-conf",
+"img": "https://www.raneen.com/media/catalog/product/s/k/sk-2404_iouhji9wzuhzu5xf_10.jpg"
+},
+{
+"id": "014bf98166db",
+"store": "رنين",
+"item": "حلة ضغط كهربائية",
+"title": "قدر ضغط من الفولاذ المقاوم للصدأ سوكاني - 9 لتر، 1200 واط، فضي",
+"price": 4824,
+"old": 10024,
+"pct": 52,
+"url": "https://www.raneen.com/ar/ran-dxweuqe-conf",
+"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1782868738553_1_1.jpg"
+},
+{
+"id": "4ab079302163",
+"store": "رنين",
+"item": "فرن كهربائي",
+"title": "فرن كهربائى فريش، 65 لتر، 2200 وات، مزود بشبكة قلي، FR-6503RCL - اسود فضي",
+"price": 4920,
+"old": 10024,
+"pct": 51,
+"url": "https://www.raneen.com/ar/el1139022bns-conf",
+"img": "https://www.raneen.com/media/catalog/product/1/e/1el1139022bns_xqcoe9qq9xnuutuv_4_1.jpg"
 },
 {
 "id": "24395f0905eb",
@@ -73,23 +139,12 @@
 "img": "https://www.raneen.com/media/catalog/product/1/_/1_8bzuxehltbpwbcrj.jpg"
 },
 {
-"id": "4974cd0fcf43",
-"store": "رنين",
-"item": "مكواة بخار",
-"title": "مكواة بخار كينوود 2600 وات، بنفسجي - STP70",
-"price": 1569,
-"old": 3019,
-"pct": 48,
-"url": "https://www.raneen.com/ar/kenwood-stp70-steam-iron-2600-watt-purple",
-"img": "https://www.raneen.com/media/catalog/product/1/-/1-2_uqli1l7rhntqabap.jpg"
-},
-{
 "id": "5e7792bc9e1f",
 "store": "رنين",
 "item": "مكنسة كهربائية",
 "title": "مكنسة كهربائية بلاك اند ديكر ، لاسلكي ، ‎SVB520JW-QW - رمادي",
 "price": 6899,
-"old": 12922,
+"old": 12924,
 "pct": 47,
 "url": "https://www.raneen.com/ar/svb520jw-qw-conf",
 "img": "https://www.raneen.com/media/catalog/product/7/1/71up-66s34l-ac-sl1500_42xoom2wrsq2ff18.jpg"
@@ -150,17 +205,6 @@
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1772280372373_1_2.jpg"
 },
 {
-"id": "59f62fcc5e19",
-"store": "رنين",
-"item": "قلاية هوائية (إير فراير)",
-"title": "قلاية هوائية بلاك اند ديكر، 8 لتر، 1700 وات، 7 وظائف أسود - SAF80-B5",
-"price": 7269,
-"old": 12363,
-"pct": 41,
-"url": "https://www.raneen.com/ar/black-and-decker-saf80-b5-air-fryer-8-liters-1700-watt-7-functions-black",
-"img": "https://www.raneen.com/media/catalog/product/1/-/1-21_qw94g8we26bknzmi.jpg"
-},
-{
 "id": "d66e389ad02c",
 "store": "رنين",
 "item": "فرن كهربائي",
@@ -183,13 +227,13 @@
 "img": "https://www.raneen.com/media/catalog/product/1/m/1mtodwfsdw13f8afl008_qlaldvlll09kkwdh_2_fjxx55ub4cxv4txr_1.jpg"
 },
 {
-"id": "3e2d0a30597d",
+"id": "f680563170a2",
 "store": "رنين",
 "item": "بوتاجاز",
 "title": "بوتاجاز فريش رينبو، 60 × 60 سم، 4 شعلة غاز، 500017269 - فضى",
-"price": 9578,
+"price": 9470,
 "old": 15545,
-"pct": 38,
+"pct": 39,
 "url": "https://www.raneen.com/ar/500017269-alhawytiappliances-conf",
 "img": "https://www.raneen.com/media/catalog/product/5/0/500017269_qswieiodk1sqe5po_1_1.jpg"
 },
@@ -214,6 +258,17 @@
 "pct": 38,
 "url": "https://btech.com/ar/p/994ffe89-8de3-4942-9348-7ae537e0bf7c",
 "img": ""
+},
+{
+"id": "044aab165856",
+"store": "رنين",
+"item": "غسالة أطباق",
+"title": "غسالة أطباق ميديا، 15 فرد، تكنولوجيا الانفرتر، MDWEF1533GUR(BS)-WU-EG - اسود",
+"price": 28339,
+"old": 45050,
+"pct": 37,
+"url": "https://www.raneen.com/ar/el1150377blk-conf",
+"img": "https://www.raneen.com/media/catalog/product/w/h/whats-app-image-2026-08-30-at-1-59-28-pm_mff7woripx7k3p5f.jpg"
 },
 {
 "id": "773ba865673d",
@@ -249,17 +304,6 @@
 "img": "https://www.raneen.com/media/catalog/product/1/_/1_10__155_1.jpg"
 },
 {
-"id": "30869a0309f0",
-"store": "رنين",
-"item": "غسالة أطباق",
-"title": "غسالة أطباق ميديا، 15 فرد، تكنولوجيا الانفرتر، MDWEF1533GUR(BS)-WU-EG - اسود",
-"price": 29388,
-"old": 45050,
-"pct": 35,
-"url": "https://www.raneen.com/ar/el1150377blk-conf",
-"img": "https://www.raneen.com/media/catalog/product/w/h/whats-app-image-2026-08-30-at-1-59-28-pm_mff7woripx7k3p5f.jpg"
-},
-{
 "id": "ac63b322bd14",
 "store": "رنين",
 "item": "كبة / محضر طعام",
@@ -269,6 +313,17 @@
 "pct": 35,
 "url": "https://www.raneen.com/ar/el1116094blk-2",
 "img": "https://www.raneen.com/media/catalog/product/6/1/61-uv-ebhq0-l-ac-sx679_cquvqk6vfbk8harp_4.jpg"
+},
+{
+"id": "421c1abb5371",
+"store": "رنين",
+"item": "ماكينة قهوة",
+"title": "ماكينة تحضير القهوة التركية اوكا ريتش سبين برو، 700 وات، OK0026-K - اسود نحاسي",
+"price": 5529,
+"old": 8530,
+"pct": 35,
+"url": "https://www.raneen.com/ar/okka-ok0026-k-rich-spin-pro-turkish-coffee-maker-700-watt-black-copper-2",
+"img": "https://www.raneen.com/media/catalog/product/o/k/ok0026-k-2_1.jpg"
 },
 {
 "id": "be30126e836f",
@@ -282,17 +337,6 @@
 "img": "https://www.raneen.com/media/catalog/product/1/h/1ho1139005rd1_q34xxyonlsiypvsg.jpg"
 },
 {
-"id": "c7ef12e6f584",
-"store": "رنين",
-"item": "قلاية هوائية (إير فراير)",
-"title": "قلاية هوائية ديجيتال بلاك اند ديكر، 5.8 لتر، 1700 وات، AF700-B5 - اسود",
-"price": 5319,
-"old": 8019,
-"pct": 34,
-"url": "https://www.raneen.com/ar/black-decker-af700-digital-air-fryer-4-3-liters-1700-watt-black-2",
-"img": "https://www.raneen.com/media/catalog/product/a/f/af700b5blk_ojdzafmeveyq9url.jpg"
-},
-{
 "id": "ef97c695988e",
 "store": "رنين",
 "item": "مكواة بخار",
@@ -304,17 +348,6 @@
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1772300302255_1.jpg"
 },
 {
-"id": "ee837745a9f6",
-"store": "بي تك",
-"item": "ساوند بار / مسرح منزلي",
-"title": "ساوند بار سوني ، عدد 51 قناة ، اسود - HT-S20R",
-"price": 12499,
-"old": 18500,
-"pct": 32,
-"url": "https://btech.com/ar/p/8e5bd896-dd95-4a17-a4dd-ba2720512d7a",
-"img": ""
-},
-{
 "id": "6ffdda589db5",
 "store": "رنين",
 "item": "ثلاجة",
@@ -324,6 +357,17 @@
 "pct": 32,
 "url": "https://www.raneen.com/ar/el1114646blk-2",
 "img": "https://www.raneen.com/media/catalog/product/1/-/1-1_0yxqwtia3eusme0w_7.jpg"
+},
+{
+"id": "ee837745a9f6",
+"store": "بي تك",
+"item": "ساوند بار / مسرح منزلي",
+"title": "ساوند بار سوني ، عدد 51 قناة ، اسود - HT-S20R",
+"price": 12499,
+"old": 18500,
+"pct": 32,
+"url": "https://btech.com/ar/p/8e5bd896-dd95-4a17-a4dd-ba2720512d7a",
+"img": ""
 },
 {
 "id": "a17fd219dd4f",
@@ -348,17 +392,6 @@
 "img": "https://www.raneen.com/media/catalog/product/2/_/2_fqlvwktovintoyix_4.jpg"
 },
 {
-"id": "1d312aa88fef",
-"store": "رنين",
-"item": "عجان كهربائي",
-"title": "عجان كهربائي سوكانى ، 1600 وات ، 6 لتر، SK-05008 - اسود فضي",
-"price": 6224,
-"old": 9025,
-"pct": 31,
-"url": "https://www.raneen.com/ar/sokany-electric-stand-mixer-1600-watts-6-liters-sk-05008-black-silver-1",
-"img": "https://www.raneen.com/media/catalog/product/5/0/5039_9wsyspglgxjb92lg_1.jpg"
-},
-{
 "id": "34ca35de131f",
 "store": "رنين",
 "item": "مكنسة روبوت",
@@ -381,6 +414,17 @@
 "img": "https://www.raneen.com/media/catalog/product/2/-/2-3_tqn8bd2gih9kdhqk.jpg"
 },
 {
+"id": "bf7e6e1e9f4d",
+"store": "رنين",
+"item": "عجان كهربائي",
+"title": "عجان كهربائي كينوود، 1000 وات 4.3 لتر، KHC29.A0SI - فضى",
+"price": 12699,
+"old": 18124,
+"pct": 30,
+"url": "https://www.raneen.com/ar/el1096624slv",
+"img": "https://www.raneen.com/media/catalog/product/6/1/61nz-xgr-ceil-ac-sl1500_wbq7nqempuubobc9_1.jpg"
+},
+{
 "id": "6419cd4d3851",
 "store": "بي تك",
 "item": "سخان مياه",
@@ -390,28 +434,6 @@
 "pct": 30,
 "url": "https://btech.com/ar/p/3119a7a4-63d8-4d14-81e5-d8c615d70c36",
 "img": ""
-},
-{
-"id": "40f70eafe7e1",
-"store": "بي تك",
-"item": "ساوند بار / مسرح منزلي",
-"title": "ساوند بار سوني ، عدد 2 قناة ، اسود - HTS100F",
-"price": 6321,
-"old": 8900,
-"pct": 29,
-"url": "https://btech.com/ar/p/06634b98-662a-49ff-9316-df531dda504a",
-"img": ""
-},
-{
-"id": "98257cbb32c4",
-"store": "رنين",
-"item": "طقم حلل استانلس",
-"title": "طقم حلل الومنيوم الزنوكي، 40 قطعة - فضي",
-"price": 7999,
-"old": 11270,
-"pct": 29,
-"url": "https://www.raneen.com/ar/ho1136440slv?one_ad_id=UFJPRFVDVHwzQUN8MHwwfDB8TVozfFRacXwyNjh8MHwwfDM5fDdZcVRneHx8fDUuODl8ZGI4YTgyYTktYjk1NS00OTIyLWI4ZmMtZjQ2MmFiZjdjZWNkfGRiOGE4MmE5LWI5NTUtNDkyMi1iOGZjLWY0NjJhYmY3Y2VjZHxBUkFCSUN8MXwyMDI2LTEyLTI4VDEzOjEzOjQzWnxbXXzYt9mC2YUg2K3ZhNmEINin2LPYqtin2YbZhNizfHx8W11ZB4TN7i6SFg&one_placement_id=39",
-"img": "https://www.raneen.com/media/catalog/product/0/0/00_7.jpg"
 },
 {
 "id": "c125511f84b5",
@@ -425,37 +447,15 @@
 "img": "https://www.raneen.com/media/catalog/product/1/5/1593332171_1054724_1_1.jpg"
 },
 {
-"id": "ff13a51eee6f",
-"store": "رنين",
-"item": "مروحة سقف",
-"title": "مروحة سقف بريفيكس ماجيك 56 بوصة، بتصميم خشبي، مع ريموت كنترول، CFM-56 - بني",
-"price": 3619,
-"old": 5120,
-"pct": 29,
-"url": "https://www.raneen.com/ar/prifix-magic-56-inch-ceiling-fan-wooden-design-with-remote-control-cfm-56-brown",
-"img": "https://www.raneen.com/media/catalog/product/1/_/1_36__36.jpg"
-},
-{
-"id": "363305c39bbe",
+"id": "98a086ce525a",
 "store": "رنين",
 "item": "تكييف",
 "title": "تكييف سبليت سمارت انفرتر فريش، 1.5 حصان، بارد فقط، SIFW13C/IP-AG - ابيض",
-"price": 21500,
+"price": 21494,
 "old": 30050,
 "pct": 28,
 "url": "https://www.raneen.com/ar/fresh-sifw13c-ip-sifw13c-ox2-smart-inverter-split-air-conditioning-1-5-hp-only-cooling-white-2",
 "img": "https://www.raneen.com/media/catalog/product/b/0/b0cc6n12b9wht_pph9173axm2vdgfn_2_1.jpg"
-},
-{
-"id": "33fc1901bbdd",
-"store": "رنين",
-"item": "سخان مياه",
-"title": "سخان مياه كهرباء ديجيتال فينوس فريش، 50 لتر، موفر لأستهلاك الكهرباء - رمادى",
-"price": 4699,
-"old": 6500,
-"pct": 28,
-"url": "https://www.raneen.com/ar/fresh-venus-electric-water-heater-50-liters-up-to-25-electrical-consumption-grey-2",
-"img": "https://www.raneen.com/media/catalog/product/1/s/1sfrheel18345000l008_1.jpg"
 },
 {
 "id": "26a6c1d0856f",
@@ -478,6 +478,28 @@
 "pct": 27,
 "url": "https://www.raneen.com/ar/190524-conf",
 "img": "https://www.raneen.com/media/catalog/product/1/9/190524_udssdchi31jkzarf.jpg"
+},
+{
+"id": "54c0dbe440ee",
+"store": "رنين",
+"item": "ثلاجة",
+"title": "ثلاجة نوفروست شارب ، 450 لتر ، 2 باب ،SJ-58C (BE) - بيج",
+"price": 36449,
+"old": 49710,
+"pct": 27,
+"url": "https://www.raneen.com/ar/sharp-no-frost-refrigerator-450-liters-2-door-sj-58c-be-beige",
+"img": "https://www.raneen.com/media/catalog/product/s/j/sj-58cbe_ypcyrq8b9ypz8tcn.jpg"
+},
+{
+"id": "16255eb2e11b",
+"store": "رنين",
+"item": "مروحة سقف",
+"title": "مروحة سقف بريفيكس ماجيك 56 بوصة، بتصميم خشبي، مع ريموت كنترول، CFM-56 - بني",
+"price": 3719,
+"old": 5120,
+"pct": 27,
+"url": "https://www.raneen.com/ar/prifix-magic-56-inch-ceiling-fan-wooden-design-with-remote-control-cfm-56-brown",
+"img": "https://www.raneen.com/media/catalog/product/1/_/1_36__36.jpg"
 },
 {
 "id": "79a9469358ec",
@@ -513,17 +535,6 @@
 "img": "https://www.raneen.com/media/catalog/product/1/h/1ho1161837ofw_jhhklqolxqfljcqv.jpg"
 },
 {
-"id": "f616cecceb00",
-"store": "رنين",
-"item": "سخان مياه",
-"title": "سخان كهرباء اولمبيك، 50 لتر، ديجيتال، هيرو تربو، O-945105437 - ابيض",
-"price": 5159,
-"old": 7003,
-"pct": 26,
-"url": "https://www.raneen.com/ar/olympic-o-945105437-electric-water-heater-50-liters-digital-hero-turbo-whiteel1098744wit-conf",
-"img": "https://www.raneen.com/media/catalog/product/n/e/new-project_oyu3ch4orkowntvw_1.jpg"
-},
-{
 "id": "2e6dee378664",
 "store": "رنين",
 "item": "حلة ضغط كهربائية",
@@ -533,6 +544,17 @@
 "pct": 26,
 "url": "https://www.raneen.com/ar/raf-electric-pressure-cooker-1000w-6l-capacity-digital-touch-screen-multiple-cooking-functions-stainless-steel-body-non-stick-aluminum-pot-r-172",
 "img": "https://www.raneen.com/media/catalog/product/r/_/r.172_2igsurvp5qnmipqw.jpg"
+},
+{
+"id": "f616cecceb00",
+"store": "رنين",
+"item": "سخان مياه",
+"title": "سخان كهرباء اولمبيك، 50 لتر، ديجيتال، هيرو تربو، O-945105437 - ابيض",
+"price": 5159,
+"old": 7003,
+"pct": 26,
+"url": "https://www.raneen.com/ar/olympic-o-945105437-electric-water-heater-50-liters-digital-hero-turbo-whiteel1098744wit-conf",
+"img": "https://www.raneen.com/media/catalog/product/n/e/new-project_oyu3ch4orkowntvw_1.jpg"
 },
 {
 "id": "8d138860953a",
@@ -557,15 +579,15 @@
 "img": "https://www.raneen.com/media/catalog/product/2/1/21_od2d8plu0zbnjdcs_1.jpg"
 },
 {
-"id": "222181f9614d",
+"id": "011769f10e34",
 "store": "رنين",
-"item": "ثلاجة",
-"title": "ثلاجة ديفروست هامبورج، 10 قدم، باب واحد، 280 لتر، FB29 - فضي",
-"price": 10150,
-"old": 13545,
+"item": "مكنسة كهربائية",
+"title": "مكنسة كهربائية فورتكس ميانتا، 2000 وات، VC19504A - ازرق داكن",
+"price": 5699,
+"old": 7549,
 "pct": 25,
-"url": "https://www.raneen.com/ar/hamburg-fb29-defrost-refrigerator-10-feet-one-door-280-liter-silver-fb29slv-2",
-"img": "https://www.raneen.com/media/catalog/product/d/4/d4c72132-43f2-4bcb-95f8-c695b749d261_uq36b9tfnwmnsvdz_1_1.jpg"
+"url": "https://www.raneen.com/ar/el1070519blu-conf",
+"img": "https://www.raneen.com/media/catalog/product/1/5/1596632363_mienta10705192028129_yn9rrozkiv0nkxac.jpg"
 },
 {
 "id": "67bd2c4edfa9",
@@ -612,6 +634,17 @@
 "img": "https://www.raneen.com/media/catalog/product/v/c/vc-dr200acmeb-rofaeeltrade-1_natnshclc0scjn9g.jpg"
 },
 {
+"id": "9c81e1fc2b94",
+"store": "رنين",
+"item": "سخان مياه",
+"title": "سخان مياه غاز تورنيدو ، 6 لتر، بدون مدخنة، GHE-MP6SN-W - أبيض",
+"price": 6689,
+"old": 8800,
+"pct": 24,
+"url": "https://www.raneen.com/ar/tornado-ghe-mp6sn-w-gas-gas-water-heater-6-liter-without-chimney-whiteel1114511wit-conf",
+"img": "https://www.raneen.com/media/catalog/product/e/l/el1114511wit_10.jpg"
+},
+{
 "id": "e937fb3c6722",
 "store": "رنين",
 "item": "شفاط مطبخ",
@@ -623,15 +656,15 @@
 "img": "https://www.raneen.com/media/catalog/product/s/m/smf059-flato2090cm201_67iff1vajzu86lk1.jpg"
 },
 {
-"id": "9c81e1fc2b94",
+"id": "d1aeefbe5be7",
 "store": "رنين",
-"item": "سخان مياه",
-"title": "سخان مياه غاز تورنيدو ، 6 لتر، بدون مدخنة، GHE-MP6SN-W - أبيض",
-"price": 6689,
-"old": 8800,
+"item": "خلاط",
+"title": "خلاط سوكاني SK-3333 إستانلس 3 * 1 6600 وات 3 لتر",
+"price": 3339,
+"old": 4388,
 "pct": 24,
-"url": "https://www.raneen.com/ar/tornado-ghe-mp6sn-w-gas-gas-water-heater-6-liter-without-chimney-whiteel1114511wit-conf",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1114511wit_10.jpg"
+"url": "https://www.raneen.com/ar/ran-pkn5u4h-conf",
+"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1772111897861_1_4.jpg"
 },
 {
 "id": "13d356340fb3",
@@ -744,6 +777,17 @@
 "img": "https://www.raneen.com/media/catalog/product/k/e/kenwood-bagless-vacuum-cleaner-2200-watt-vbp80-5_8jtzs5nt37h22a7t.jpg"
 },
 {
+"id": "06bddbab4eca",
+"store": "بي تك",
+"item": "شاشة تليفزيون الصالة",
+"title": "شاشة تلفزيون سمارت ال جي ، مقاس 50 بوصة ، ليد ، دقة 4K UHD ، بريسيفر داخلي - 50UA85006LA",
+"price": 17999,
+"old": 22999,
+"pct": 22,
+"url": "https://btech.com/ar/p/lg-tv-50-inch-4k-smart-led-built-in-receiver-50ua85006la",
+"img": ""
+},
+{
 "id": "5d67529bede8",
 "store": "رنين",
 "item": "طقم حلل استانلس",
@@ -753,6 +797,17 @@
 "pct": 22,
 "url": "https://www.raneen.com/ar/lines-stainless-steel-cookware-set-turkish-gold-plated-13-pieces-4-pots-frying-pan-milk-fryer-1-liter-teapot-gold-plated",
 "img": "https://www.raneen.com/media/catalog/product/q/2/q2zpwxxol1y6bekkiq8229hhvtlqf2nhaphkazss_zajg4vcxd8jzl7au.png"
+},
+{
+"id": "6615be22be2f",
+"store": "رنين",
+"item": "طقم حلل استانلس",
+"title": "طقم حلل ستانلس ستيل بغطاء زجاجي دويتو تيفال، 4 قطع - فضى",
+"price": 9999,
+"old": 12810,
+"pct": 22,
+"url": "https://www.raneen.com/ar/ho1090999slv",
+"img": "https://www.raneen.com/media/catalog/product/1/_/1_141__2_1.jpg"
 },
 {
 "id": "bc6a015f1596",
@@ -766,15 +821,15 @@
 "img": "https://www.raneen.com/media/catalog/product/b/w/bw-745604650342_uoykpi9nhjmuykmd.jpg"
 },
 {
-"id": "c3052baae339",
-"store": "بي تك",
-"item": "غسالة أطباق",
-"title": "غسالة اطباق بيكو ، سعة 10فرد ، فضي - DVS05020S",
-"price": 17300,
-"old": 21900,
+"id": "f57c56c301f5",
+"store": "رنين",
+"item": "طقم حلل استانلس",
+"title": "طقم حلل ستانلس ستيل لاينز، 16 قطعة - فضي ذهبي",
+"price": 10499,
+"old": 13265,
 "pct": 21,
-"url": "https://btech.com/ar/p/beko-dw-10plc-dvs05020s",
-"img": ""
+"url": "https://www.raneen.com/ar/ho1151397sng",
+"img": "https://www.raneen.com/media/catalog/product/1/h/1ho1151397sng_actzdvk3zwpsa7wq.jpg"
 },
 {
 "id": "8543b2f1e0ac",
@@ -821,17 +876,6 @@
 "img": ""
 },
 {
-"id": "e53f29c97d10",
-"store": "رنين",
-"item": "طقم حلل استانلس",
-"title": "طقم حلل نيوفلام استانلس استيل، 14 قطعة، صناعة تركية - فضي",
-"price": 14169,
-"old": 17669,
-"pct": 20,
-"url": "https://www.raneen.com/ar/neoflam-stainless-steel-cookware-set-14-pieces-made-in-turkey-silver?one_ad_id=UFJPRFVDVHwzS2l8MHwwfDB8TVp1fE1IN3wyNjh8MHwwfDM5fDdVQTJyb3x8fDEwLjkyfGRiOGE4MmE5LWI5NTUtNDkyMi1iOGZjLWY0NjJhYmY3Y2VjZHxkYjhhODJhOS1iOTU1LTQ5MjItYjhmYy1mNDYyYWJmN2NlY2R8QVJBQklDfDB8MjAyNi0xMi0yOFQxMzoxMzo0M1p8W1182LfZgtmFINit2YTZhCDYp9iz2KrYp9mG2YTYs3x8fFtda9Z42O06S3o&one_placement_id=39",
-"img": "https://www.raneen.com/media/catalog/product/2/4/24_lcpvhcopcdrgj7bg.jpg"
-},
-{
 "id": "5b240b3777e6",
 "store": "رنين",
 "item": "ميكروويف",
@@ -854,15 +898,15 @@
 "img": ""
 },
 {
-"id": "54cff592d90e",
-"store": "رنين",
-"item": "خلاط",
-"title": "خلاط كهربائى بليندفورس مولونيكس، سعة 2 لتر، بقوة 800 وات، Lm42X2Eg - ابيض",
-"price": 3750,
-"old": 4662,
+"id": "49093ff041ae",
+"store": "بي تك",
+"item": "شفاط مطبخ",
+"title": "شفاط بلت ان مسطح زانوسي ، مقاس 90 سم ، فضي - ZHT911X",
+"price": 7999,
+"old": 9999,
 "pct": 20,
-"url": "https://www.raneen.com/ar/el1120661wit-2",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1120661wit-1_2.jpg"
+"url": "https://btech.com/ar/p/zanussi-builtin-hood-zht911x",
+"img": ""
 },
 {
 "id": "157f7c314a2c",
@@ -887,6 +931,17 @@
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1779357383087_1_4.jpg"
 },
 {
+"id": "11c403d1f23a",
+"store": "بي تك",
+"item": "مكواة بخار",
+"title": "مكواة بخار كينوود ،اخضر - STP70WG",
+"price": 2650,
+"old": 3333,
+"pct": 20,
+"url": "https://btech.com/ar/p/kenwood-steam-iron-2600w-stp70000wg",
+"img": ""
+},
+{
 "id": "38df3fa68fa5",
 "store": "رنين",
 "item": "غسالة أطباق",
@@ -898,17 +953,6 @@
 "img": "https://www.raneen.com/media/catalog/product/2/5/25926870-sms26ai00v-stp-def_lkro3yujxq84snec_1.jpg"
 },
 {
-"id": "4267cd25c481",
-"store": "بي تك",
-"item": "بوتاجاز",
-"title": "بوتاجاز غاز بيكو ، عدد 5 شعلة ، اسود وفضي - BGGR12112 GXF",
-"price": 13779,
-"old": 16999,
-"pct": 19,
-"url": "https://btech.com/ar/p/f1e06cdb-c78f-41a8-abf2-b649a171bf0b",
-"img": ""
-},
-{
 "id": "91a621747fc4",
 "store": "رنين",
 "item": "فرن كهربائي",
@@ -918,6 +962,17 @@
 "pct": 19,
 "url": "https://www.raneen.com/ar/lx9320-conf",
 "img": "https://www.raneen.com/media/catalog/product/9/3/9320-inox-panel-siyah-govde_pera-capraz-scaled_1.jpg"
+},
+{
+"id": "4267cd25c481",
+"store": "بي تك",
+"item": "بوتاجاز",
+"title": "بوتاجاز غاز بيكو ، عدد 5 شعلة ، اسود وفضي - BGGR12112 GXF",
+"price": 13779,
+"old": 16999,
+"pct": 19,
+"url": "https://btech.com/ar/p/f1e06cdb-c78f-41a8-abf2-b649a171bf0b",
+"img": ""
 },
 {
 "id": "ee5b6c997216",
@@ -953,6 +1008,17 @@
 "img": ""
 },
 {
+"id": "c870e070eb64",
+"store": "رنين",
+"item": "سخان مياه",
+"title": "سخان مياه كهرباء ديجيتال تورنيدو، 55 لتر، EWH-S55CSE-F - أوف وايت",
+"price": 13899,
+"old": 17023,
+"pct": 18,
+"url": "https://www.raneen.com/ar/tornado-ewh-s55cse-f-digital-electric-water-heater-55-liter-off-white-el1066727slv-1",
+"img": "https://www.raneen.com/media/catalog/product/e/l/el1066727slv_eyfz4mpjmehdfldy.jpg"
+},
+{
 "id": "7443f6306a4e",
 "store": "رنين",
 "item": "ميكروويف",
@@ -962,28 +1028,6 @@
 "pct": 18,
 "url": "https://www.raneen.com/ar/r-250mgr-sl2-conf",
 "img": "https://www.raneen.com/media/catalog/product/4/_/4_254_1_5_z0tlixbajqzvfw0l_1.jpg"
-},
-{
-"id": "dbe3e449dc32",
-"store": "رنين",
-"item": "فرن كهربائي",
-"title": "فرن كهربائي بالشواية تورنيدو، 1800 وات، 48 لتر، TEO-48DGE(K) - اسود",
-"price": 4874,
-"old": 5977,
-"pct": 18,
-"url": "https://www.raneen.com/ar/teo48dgekblk-conf",
-"img": "https://www.raneen.com/media/catalog/product/1/_/1_1217_2.jpg"
-},
-{
-"id": "4857608640a3",
-"store": "رنين",
-"item": "مروحة سقف",
-"title": "مروحة سقف بريفيكس ألفا بريموت 60 بوصة أسود CFA-60",
-"price": 3619,
-"old": 4411,
-"pct": 18,
-"url": "https://www.raneen.com/ar/cfa-60-abdelaziz-1",
-"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1790238005297_1_1.jpg"
 },
 {
 "id": "762cceea8438",
@@ -1030,17 +1074,6 @@
 "img": ""
 },
 {
-"id": "853372159ae5",
-"store": "رنين",
-"item": "ميكروويف",
-"title": "ميكروويف سولو تورنيدو، 25 لتر، 900 وات، TMDS-25EL-BKS - اسود",
-"price": 7900,
-"old": 9525,
-"pct": 17,
-"url": "https://www.raneen.com/ar/el1145612blk-conf",
-"img": "https://www.raneen.com/media/catalog/product/6/_/6_lntafv5m8meywubs_1_2.jpg"
-},
-{
 "id": "05a7e56a1ae5",
 "store": "رنين",
 "item": "فرن كهربائي",
@@ -1050,6 +1083,17 @@
 "pct": 17,
 "url": "https://www.raneen.com/ar/black-decker-tro60-electric-oven-toaster-griller-1800w",
 "img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1785840296806_1.jpg"
+},
+{
+"id": "853372159ae5",
+"store": "رنين",
+"item": "ميكروويف",
+"title": "ميكروويف سولو تورنيدو، 25 لتر، 900 وات، TMDS-25EL-BKS - اسود",
+"price": 7900,
+"old": 9525,
+"pct": 17,
+"url": "https://www.raneen.com/ar/el1145612blk-conf",
+"img": "https://www.raneen.com/media/catalog/product/6/_/6_lntafv5m8meywubs_1_2.jpg"
 },
 {
 "id": "056e51046acc",
@@ -1096,17 +1140,6 @@
 "img": ""
 },
 {
-"id": "30660a204ec5",
-"store": "رنين",
-"item": "حلة ضغط كهربائية",
-"title": "حلة ضغط اوتوماتيك ستانلس ستيل الزا، 14 لتر - فضي",
-"price": 6699,
-"old": 8095,
-"pct": 17,
-"url": "https://www.raneen.com/ar/ho1125167sl1",
-"img": "https://www.raneen.com/media/catalog/product/1/2/126_bbw6k4s6odxrfmmb.jpg"
-},
-{
 "id": "0e320844f94b",
 "store": "رنين",
 "item": "شاشة تليفزيون الصالة",
@@ -1129,17 +1162,6 @@
 "img": "https://www.raneen.com/media/catalog/product/1/0/1049001-1_sptcmmgdcxqhkgak_1_1.jpg"
 },
 {
-"id": "90564028574c",
-"store": "رنين",
-"item": "مكنسة كهربائية",
-"title": "مكنسة كهربائية يدوية تيفال، لاسلكية، 140 وات، سعة 0.44 لتر، TY6A35EG - اسود فضي",
-"price": 7799,
-"old": 9315,
-"pct": 16,
-"url": "https://www.raneen.com/ar/el1141783bns",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1141783bns_imcjfa6rrweeed9r.jpg"
-},
-{
 "id": "180acda0e7bb",
 "store": "بي تك",
 "item": "قلاية هوائية (إير فراير)",
@@ -1151,15 +1173,15 @@
 "img": ""
 },
 {
-"id": "b517d6a0c0b9",
+"id": "796319a63f51",
 "store": "رنين",
-"item": "حلة ضغط كهربائية",
-"title": "حلة ضغط ستانلس ستيل الازا، اوتوماتيك، 12 لتر - فضي",
-"price": 6199,
-"old": 7360,
+"item": "مروحة سقف",
+"title": "مروحة سقف بريفيكس ألفا بريموت 60 بوصة أسود CFA-60",
+"price": 3719,
+"old": 4411,
 "pct": 16,
-"url": "https://www.raneen.com/ar/ho1123935bns",
-"img": "https://www.raneen.com/media/catalog/product/1/4/141_ayxtqxezqgybmljq.jpg"
+"url": "https://www.raneen.com/ar/cfa-60-abdelaziz-1",
+"img": "https://www.raneen.com/media/catalog/product/p/r/product_image_1790238005297_1_1.jpg"
 },
 {
 "id": "138cc725a071",
@@ -1171,6 +1193,17 @@
 "pct": 15,
 "url": "https://www.raneen.com/ar/el1147147blk-conf",
 "img": "https://www.raneen.com/media/catalog/product/e/l/el1147147blk-1-jfif_zrscfjthrrfywqhy.jpg"
+},
+{
+"id": "e04ff31b43d9",
+"store": "رنين",
+"item": "سخان مياه",
+"title": "سخان مياه كهربائي تورنيدو، 1800 وات، 45 لتر، مزود بشاشة ديجيتال، EWH-S45CSE-S - فضي",
+"price": 11449,
+"old": 13500,
+"pct": 15,
+"url": "https://www.raneen.com/ar/el1076955slv-1",
+"img": "https://www.raneen.com/media/catalog/product/e/l/el1076955slv-conf-amg_hihcmtnysfdgmhao.jpg"
 },
 {
 "id": "a44b9d2fc2d9",
@@ -1195,17 +1228,6 @@
 "img": "https://www.raneen.com/media/catalog/product/2/_/2_3276.jpg"
 },
 {
-"id": "34f230e0be92",
-"store": "رنين",
-"item": "ماكينة قهوة",
-"title": "ماكينة قهوة اسبريسو بلاك+ديكر، 1 لتر، 2 كوب، 1450 وات ، ECM150-B5 - فضي",
-"price": 8489,
-"old": 10039,
-"pct": 15,
-"url": "https://www.raneen.com/ar/black-decker-espresso-coffee-maker-1-liter-2-cups-1450-watt-ecm150-b5-silver-2",
-"img": "https://www.raneen.com/media/catalog/product/7/_/7_0xbwcqmsp5uu4gzz.jpg"
-},
-{
 "id": "318426272266",
 "store": "بي تك",
 "item": "كولدير مياه",
@@ -1215,17 +1237,6 @@
 "pct": 15,
 "url": "https://btech.com/ar/p/c80eccfd-48d8-49ec-9e11-8b3330c288e6",
 "img": ""
-},
-{
-"id": "e04ff31b43d9",
-"store": "رنين",
-"item": "سخان مياه",
-"title": "سخان مياه كهربائي تورنيدو، 1800 وات، 45 لتر، مزود بشاشة ديجيتال، EWH-S45CSE-S - فضي",
-"price": 11449,
-"old": 13500,
-"pct": 15,
-"url": "https://www.raneen.com/ar/el1076955slv-1",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1076955slv-conf-amg_hihcmtnysfdgmhao.jpg"
 },
 {
 "id": "59414ad56a98",
@@ -1250,6 +1261,17 @@
 "img": "https://www.raneen.com/media/catalog/product/o/r/original_hozzeqdetp0oomjh.jpg"
 },
 {
+"id": "fb78608d24fc",
+"store": "رنين",
+"item": "ثلاجة",
+"title": "ثلاجة نوفروست ميديا، 535 لتر، 2 باب، انفرتر، ديجيتال، MDRT723MTN46D - فضي",
+"price": 34935,
+"old": 40414,
+"pct": 14,
+"url": "https://www.raneen.com/ar/el1117132slv-2",
+"img": "https://www.raneen.com/media/catalog/product/e/l/el1117132slv_12_2.jpg"
+},
+{
 "id": "26074b28ef79",
 "store": "بي تك",
 "item": "غسالة أطباق",
@@ -1261,15 +1283,26 @@
 "img": ""
 },
 {
-"id": "fb78608d24fc",
+"id": "62332162b3f6",
 "store": "رنين",
-"item": "ثلاجة",
-"title": "ثلاجة نوفروست ميديا، 535 لتر، 2 باب، انفرتر، ديجيتال، MDRT723MTN46D - فضي",
-"price": 34935,
-"old": 40414,
+"item": "شاشة تليفزيون الصالة",
+"title": "تلفزيون سمارت سامسونج، 65 بوصة، UHD ، Mini LED، ريسيفر داخلي، بدون إطار، UA65M70HAUXEG - اسود",
+"price": 28999,
+"old": 33899,
 "pct": 14,
-"url": "https://www.raneen.com/ar/el1117132slv-2",
-"img": "https://www.raneen.com/media/catalog/product/e/l/el1117132slv_12_2.jpg"
+"url": "https://www.raneen.com/ar/catalog/product/view/id/1791836/s/el1152332blk/?one_ad_id=UFJPRFVDVHwzNlN8MHwwfDB8S05yfFFpV3wyNjh8MHwwfDM5fDV4cTFzMXx8fDE3LjU2fGI5ZDRjOTc1LWFkNTctNGIxNS04YTBjLWQ3YmExMDE2ZmQ2NnxiOWQ0Yzk3NS1hZDU3LTRiMTUtOGEwYy1kN2JhMTAxNmZkNjZ8QVJBQklDfDB8MjAyNi0xMi0yOFQxOTowMDo0OFp8W1182LTYp9i02Kkg2LPZhdin2LHYqiA1NSDYqNmI2LXYqXx8fFtdj8IxjEzTvZs&one_placement_id=39",
+"img": "https://www.raneen.com/media/catalog/product/e/g/eg-mini-led-m70h-ua65m70hauxeg-552250114_1.jpg"
+},
+{
+"id": "9077d3483e0d",
+"store": "رنين",
+"item": "حلة ضغط كهربائية",
+"title": "حلة ضغط كهربائية متعددة الوظائف 16 في 1 كينوود، 8 لتر ، 1300 وات ، PCM95.000BK - اسود",
+"price": 8875,
+"old": 10379,
+"pct": 14,
+"url": "https://www.raneen.com/ar/kenwood-pcm95-000bk-16-in-1-multifunctional-electric-pressure-cooker-8-liter-1300-watt-black-1",
+"img": "https://www.raneen.com/media/catalog/product/8/_/8_medembocph77yycz_3.jpg"
 },
 {
 "id": "236de2ba32f9",
@@ -1294,15 +1327,15 @@
 "img": ""
 },
 {
-"id": "70f24264970a",
-"store": "رنين",
-"item": "حلة ضغط كهربائية",
-"title": "حلة ضغط كهربائية متعددة الوظائف 16 في 1 كينوود، 8 لتر ، 1300 وات ، PCM95.000BK - اسود",
-"price": 8880,
-"old": 10379,
+"id": "231df9fe5f15",
+"store": "بي تك",
+"item": "شفاط مطبخ",
+"title": "شفاط بلت ان هرمي كينوود ، مقاس 90 سم ، ستانلس ستيل - HOD90.45SS",
+"price": 7699,
+"old": 8969,
 "pct": 14,
-"url": "https://www.raneen.com/ar/kenwood-pcm95-000bk-16-in-1-multifunctional-electric-pressure-cooker-8-liter-1300-watt-black-1",
-"img": "https://www.raneen.com/media/catalog/product/8/_/8_medembocph77yycz_3.jpg"
+"url": "https://btech.com/ar/p/kenwood-built-in-pyramid-hood-90-cm-stainless-steel-hod90-450ss",
+"img": ""
 },
 {
 "id": "5882fd14a53a",
@@ -1325,6 +1358,17 @@
 "pct": 13,
 "url": "https://www.raneen.com/ar/el1126984gry-conf",
 "img": "https://www.raneen.com/media/catalog/product/h/i/hitachi-washing-machine-10-kg-6-kg-dryer-inverter-grey-bd-d100yfvem-front_xxv66t9czwynrwzp_1.jpg"
+},
+{
+"id": "a0ba2edcfa21",
+"store": "بي تك",
+"item": "ديب فريزر",
+"title": "ديب فريزر رأسي فريش ، سعة 270 لتر ، نوفروست ، انفرتر ، اسود - FNU-LR271SB-4K - 23641",
+"price": 20999,
+"old": 24069,
+"pct": 13,
+"url": "https://btech.com/ar/p/fresh-nofrost-upright-deep-freezer-270-liter-inverter-motor-black-fnu-lr271sb-4k-23641",
+"img": ""
 },
 {
 "id": "1e36b06c1986",
@@ -1371,6 +1415,28 @@
 "img": ""
 },
 {
+"id": "1e44807d8c28",
+"store": "رنين",
+"item": "ثلاجة",
+"title": "ثلاجة نوفروست توشيبا، 535 لتر، 2 باب، تقنية تقنية Origin Inverter، فريزر بالاعلى، GR-RT702WE-PMN(06) - رمادي",
+"price": 41099,
+"old": 46025,
+"pct": 11,
+"url": "https://www.raneen.com/ar/el1114566gry-1",
+"img": "https://www.raneen.com/media/catalog/product/1/m/1mtorefsrt702we7l020_1__11zon.jpeg"
+},
+{
+"id": "5ee2144d4c85",
+"store": "بي تك",
+"item": "غسالة أطباق",
+"title": "غسالة اطباق انديست ، سعة 9فرد ، فضي - DFS 1A50 S",
+"price": 15999,
+"old": 17999,
+"pct": 11,
+"url": "https://btech.com/ar/p/indesit-dishwasher-9-persons-silver-dfs-1a50-s",
+"img": ""
+},
+{
 "id": "14c352312434",
 "store": "بي تك",
 "item": "ساوند بار / مسرح منزلي",
@@ -1402,17 +1468,6 @@
 "pct": 11,
 "url": "https://www.raneen.com/ar/el1144742slv-conf",
 "img": "https://www.raneen.com/media/catalog/product/3/_/3_6_4.jpg"
-},
-{
-"id": "1e44807d8c28",
-"store": "رنين",
-"item": "ثلاجة",
-"title": "ثلاجة نوفروست توشيبا، 535 لتر، 2 باب، تقنية تقنية Origin Inverter، فريزر بالاعلى، GR-RT702WE-PMN(06) - رمادي",
-"price": 41099,
-"old": 46025,
-"pct": 11,
-"url": "https://www.raneen.com/ar/el1114566gry-1",
-"img": "https://www.raneen.com/media/catalog/product/1/m/1mtorefsrt702we7l020_1__11zon.jpeg"
 },
 {
 "id": "672c60a895b4",
@@ -1569,6 +1624,17 @@
 "img": ""
 },
 {
+"id": "97ac34aa517a",
+"store": "بي تك",
+"item": "سخان مياه",
+"title": "سخان كهرباء زانوسي ، سعة 50 لتر ، ابيض - ZYE05031WN",
+"price": 4288,
+"old": 4749,
+"pct": 10,
+"url": "https://btech.com/ar/p/zanussi-electric-water-heater-50liters-zye05031wn",
+"img": ""
+},
+{
 "id": "5a3a1ccb419c",
 "store": "بي تك",
 "item": "تكييف",
@@ -1633,17 +1699,6 @@
 "pct": 9,
 "url": "https://btech.com/ar/p/fresh-gas-cooker-5burners-black-silver-16948",
 "img": ""
-},
-{
-"id": "c4c92a490b77",
-"store": "رنين",
-"item": "شاشة تليفزيون الصالة",
-"title": "تلفزيون سمارت سامسونج، 55 بوصة، Neo-QLED، 4K، ريسيفر داخلي، Mini LED، بدون إطار، QA55QN70HAUXEG - اسود",
-"price": 33999,
-"old": 37099,
-"pct": 8,
-"url": "https://www.raneen.com/ar/el1160181blk",
-"img": "https://www.raneen.com/media/catalog/product/w/h/whatsapp_image_2026-11-03_at_11.43.39_am_4_.jpeg"
 },
 {
 "id": "e0d23d960f60",
